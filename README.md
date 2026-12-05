@@ -12,5 +12,9 @@ Web de la academia Triángulo Digital de Segues Digital, diseñada en Google Sti
 | Inicio | index.html | m/index.html |
 | Detalle de formación y checkout | formacion.html | m/formacion.html |
 | Confirmación de compra | confirmacion.html | m/confirmacion.html |
+| Solicitud de descuento para estudiantes (60 %) | solicitud-estudiantes.html | m/solicitud-estudiantes.html |
+| Solicitud enviada / error | solicitud-enviada.html | (adaptable) |
 
 Cada página redirige automáticamente a su versión móvil (menos de 768 px) o de escritorio. Añade ?desktop o ?mobile a la URL para forzar una versión.
+
+El formulario de estudiantes envía a https://seguesdigital.com/api/solicitud-estudiantes (POST multipart) y vuelve a solicitud-enviada.html.
