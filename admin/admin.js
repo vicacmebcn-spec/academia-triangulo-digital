@@ -55,6 +55,8 @@
     ya_revisada: "Esta solicitud ya estaba revisada. Se ha actualizado la lista.",
     stripe: "No se ha podido crear el enlace de pago en Stripe. La solicitud sigue pendiente; inténtalo de nuevo.",
     red: "No hay conexión con el servidor. Revisa tu conexión e inténtalo de nuevo.",
+    no_encontrada: "Esta solicitud ya no existe. Se ha actualizado la lista.",
+    servidor: "Error del servidor. Inténtalo de nuevo en unos minutos.",
     "Invalid login credentials": "Correo o contraseña incorrectos."
   };
   function message(code) { return MSG[code] || "Ha ocurrido un error (" + esc(code || "desconocido") + "). Inténtalo de nuevo."; }
