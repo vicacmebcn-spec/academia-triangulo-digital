@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://academia.seguesdigital.com/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" media="only screen and (max-width: 767px)" href="https://academia.seguesdigital.com/m/"/>
+  </url>
+  <url>
+    <loc>https://academia.seguesdigital.com/formacion.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" media="only screen and (max-width: 767px)" href="https://academia.seguesdigital.com/m/formacion.html"/>
+  </url>
+  <url>
+    <loc>https://academia.seguesdigital.com/solicitud-estudiantes.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" media="only screen and (max-width: 767px)" href="https://academia.seguesdigital.com/m/solicitud-estudiantes.html"/>
+  </url>
+</urlset>
