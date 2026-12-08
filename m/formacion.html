@@ -330,7 +330,7 @@
 <!-- Glow Accent Ring Inside Card -->
 
 <!-- Pricing Display -->
-<div class="mt-space-md flex items-baseline gap-space-sm"><span class="font-display-hero-mobile text-display-hero-mobile font-extrabold text-on-surface tracking-tight">385€</span><span class="font-headline-sm text-headline-sm text-on-surface-variant line-through font-medium">550€</span><span class="font-label-sm text-label-sm text-tertiary font-bold ml-auto bg-tertiary/10 px-2 py-1 rounded">PRECIO DE LANZAMIENTO</span></div>
+<div class="mt-space-md flex items-baseline gap-space-sm"><span class="font-display-hero-mobile text-display-hero-mobile font-extrabold text-on-surface tracking-tight">385€</span><span class="font-label-sm text-label-sm text-tertiary font-bold ml-auto bg-tertiary/10 px-2 py-1 rounded">PRECIO DE LANZAMIENTO</span></div>
 <!-- Payment Plan Option Tabs -->
 <div class="grid grid-cols-2 gap-space-sm mt-space-md">
 <button class="p-3 rounded-xl border border-primary bg-primary/10 text-left flex flex-col gap-1 transition-all cursor-pointer" id="tab-single" onclick="selectPlan('single')" type="button">
@@ -348,66 +348,13 @@
 </button>
 </div>
 <!-- Payment Methods Selector -->
-<div class="mt-space-lg flex flex-col gap-space-xs">
-<label class="font-label-md text-label-md font-semibold text-on-surface">Selecciona tu método seguro:</label>
-<div class="grid grid-cols-3 gap-space-xs">
-<!-- Card Method -->
-<button class="p-2.5 rounded-xl bg-surface-container flex flex-col items-center justify-center gap-1 text-on-surface shadow-sm transition-all" id="pm-card" onclick="setPaymentMethod('card')" type="button">
-<span class="material-symbols-outlined text-primary text-[22px]">credit_card</span>
-<span class="font-label-sm text-label-sm">Tarjeta</span>
-</button>
-<!-- Apple Pay -->
-<button class="p-2.5 rounded-xl bg-surface-container-low flex flex-col items-center justify-center gap-1 text-on-surface-variant shadow-sm transition-all hover:text-on-surface" id="pm-apple" onclick="setPaymentMethod('apple')" type="button">
-<span class="material-symbols-outlined text-[22px]">phone_iphone</span>
-<span class="font-label-sm text-label-sm">Apple Pay</span>
-</button>
-<!-- Google Pay -->
-<button class="p-2.5 rounded-xl bg-surface-container-low flex flex-col items-center justify-center gap-1 text-on-surface-variant shadow-sm transition-all hover:text-on-surface" id="pm-google" onclick="setPaymentMethod('google')" type="button">
-<span class="material-symbols-outlined text-[22px]">account_balance_wallet</span>
-<span class="font-label-sm text-label-sm">Google Pay</span>
-</button>
-</div>
-</div>
+
 <!-- Checkout Form -->
-<form class="mt-space-md flex flex-col gap-space-sm" id="checkout-form" onsubmit="event.preventDefault(); simulateCheckout();">
-<div class="flex flex-col gap-1">
-<label class="font-label-sm text-label-sm text-on-surface-variant" for="student-name">Nombre y Apellidos</label>
-<input class="w-full px-space-md py-3 rounded-xl bg-surface-container-lowest text-on-surface placeholder:text-outline font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-low transition-colors shadow-inner" id="student-name" placeholder="p. ej. Sofía Martínez" required="" type="text">
+<div class="flex flex-col gap-3 mt-space-sm">
+<a id="submit-btn" href="aviso-pago-seguro.html" class="w-full py-4 rounded-xl bg-gradient-to-r from-primary-container to-inverse-primary text-on-primary font-title-md text-title-md font-bold flex items-center justify-center gap-2 shadow-[0_4px_20px_rgba(77,142,255,0.45)] hover:shadow-[0_4px_26px_rgba(77,142,255,0.65)] transition-all active:scale-[0.99]"><span>Pagar 385 € + IVA con Stripe</span><span class="material-symbols-outlined text-[20px]">arrow_forward</span></a>
+<p class="flex items-start gap-2 font-body-sm text-body-sm text-on-surface-variant"><span class="material-symbols-outlined text-tertiary text-[18px] shrink-0">lock</span><span>Pagas en la página segura de <strong class="text-on-surface">Stripe</strong> con tarjeta o los demás métodos que ofrece Stripe, como Klarna. Nosotros nunca vemos ni guardamos los datos de tu tarjeta.</span></p>
+<p class="font-label-sm text-label-sm text-outline">Al continuar aceptas los <a class="underline hover:text-primary" href="#">términos de venta</a> y la <a class="underline hover:text-primary" href="https://seguesdigital.com/privacidad" target="_blank" rel="noopener">política de privacidad</a>.</p>
 </div>
-<div class="flex flex-col gap-1">
-<label class="font-label-sm text-label-sm text-on-surface-variant" for="student-email">Correo electrónico de acceso</label>
-<input class="w-full px-space-md py-3 rounded-xl bg-surface-container-lowest text-on-surface placeholder:text-outline font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-low transition-colors shadow-inner" id="student-email" placeholder="sofia@ejemplo.com" required="" type="email">
-</div>
-<div class="flex flex-col gap-space-sm" id="card-fields-wrapper">
-<div class="flex flex-col gap-1">
-<label class="font-label-sm text-label-sm text-on-surface-variant" for="student-card">Número de tarjeta</label>
-<div class="relative w-full">
-<input class="w-full pl-space-md pr-10 py-3 rounded-xl bg-surface-container-lowest text-on-surface placeholder:text-outline font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-low transition-colors shadow-inner" id="student-card" maxlength="19" placeholder="4000 1234 5678 9010" type="text">
-<span class="material-symbols-outlined text-outline absolute right-3 top-3 text-[20px]">lock</span>
-</div>
-</div>
-<div class="grid grid-cols-2 gap-space-sm">
-<div class="flex flex-col gap-1">
-<label class="font-label-sm text-label-sm text-on-surface-variant" for="card-exp">Caducidad</label>
-<input class="w-full px-space-md py-3 rounded-xl bg-surface-container-lowest text-on-surface placeholder:text-outline font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-low transition-colors shadow-inner" id="card-exp" maxlength="5" placeholder="MM/AA" type="text">
-</div>
-<div class="flex flex-col gap-1">
-<label class="font-label-sm text-label-sm text-on-surface-variant" for="card-cvc">CVC / CVC2</label>
-<input class="w-full px-space-md py-3 rounded-xl bg-surface-container-lowest text-on-surface placeholder:text-outline font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-low transition-colors shadow-inner" id="card-cvc" maxlength="4" placeholder="•••" type="password">
-</div>
-</div>
-</div>
-<!-- Privacy & Security Check -->
-<div class="flex items-center gap-2 mt-1">
-<input class="w-4 h-4 rounded bg-surface-container-lowest text-primary accent-primary cursor-pointer" id="terms" required="" type="checkbox">
-<label class="font-label-sm text-label-sm text-on-surface-variant cursor-pointer" for="terms">Acepto los términos y política de privacidad.</label>
-</div>
-<!-- CTA Button with Glowing Arc -->
-<button class="w-full py-4 mt-space-sm rounded-xl font-title-md text-title-md font-bold text-on-primary bg-gradient-to-r from-primary-container to-inverse-primary shadow-[0_4px_24px_rgba(77,142,255,0.45)] hover:shadow-[0_4px_30px_rgba(77,142,255,0.65)] transition-all flex items-center justify-center gap-2 active:scale-[0.98]" id="submit-btn" type="submit" onclick="window.location.href='aviso-pago-seguro.html'">
-<span>Completar Inscripción Inmediata</span>
-<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
-</button>
-<div class="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 pt-2 text-[11px] text-on-surface-variant"><a class="hover:text-primary transition-colors" href="#aviso-legal">Aviso Legal</a><span>·</span><a class="hover:text-primary transition-colors" href="#privacidad">Política de Privacidad</a><span>·</span><a class="hover:text-primary transition-colors" href="#reembolso">Condiciones y Reembolso (15 días)</a></div></form>
 <div class="mt-space-sm p-3 rounded-xl bg-secondary/10 border border-outline-variant/40 flex items-center justify-between gap-3"><div class="flex items-start gap-2.5 min-w-0"><div class="w-8 h-8 rounded-lg bg-secondary/15 text-secondary flex items-center justify-center shrink-0 mt-0.5"><span class="material-symbols-outlined text-[18px]">school</span></div><div class="flex flex-col min-w-0"><div class="flex items-center gap-1.5 flex-wrap"><span class="font-label-md text-label-md font-bold text-on-surface">Promo Estudiantes</span><span class="font-code-snippet text-[11px] font-bold text-secondary bg-secondary/15 px-1.5 py-0.5 rounded">-60% · 154€</span></div><p class="font-body-sm text-[12px] text-on-surface-variant leading-tight mt-0.5">Se aplica aportando documentación acreditativa de estudios en curso.</p><a href="solicitud-estudiantes.html" class="font-label-sm text-[11px] text-tertiary hover:text-primary font-semibold inline-flex items-center gap-1 mt-1.5 transition-colors"><span>Enviar documentación y solicitar descuento</span><span class="material-symbols-outlined text-[14px]">arrow_outward</span></a></div></div></div>
 <!-- Security / Guarantees Footer -->
 <div class="mt-space-lg flex flex-col gap-space-sm pt-space-md border-t-0 bg-surface-container-lowest/50 p-space-md rounded-xl">
@@ -455,51 +402,19 @@
       if (type === 'single') {
         tabSingle.className = ACTIVE;
         tabSplit.className = INACTIVE;
-        btn.querySelector('span:first-child').innerText = 'Completar Inscripción Inmediata';
-        btn.setAttribute('onclick', "window.location.href='aviso-pago-seguro.html'");
+        btn.querySelector('span:first-child').innerText = 'Pagar 385 € + IVA con Stripe';
+        btn.setAttribute('href', 'aviso-pago-seguro.html');
       } else {
         tabSplit.className = ACTIVE;
         tabSingle.className = INACTIVE;
         btn.querySelector('span:first-child').innerText = 'Pagar en 3 cuotas con Klarna';
-        btn.setAttribute('onclick', "window.location.href='https://buy.stripe.com/00w7sNctz1vG67n5AT2sM00'");
+        btn.setAttribute('href', 'https://buy.stripe.com/00w7sNctz1vG67n5AT2sM00');
       }
     }
 
-    function setPaymentMethod(method) {
-      const cardBtn = document.getElementById('pm-card');
-      const appleBtn = document.getElementById('pm-apple');
-      const googleBtn = document.getElementById('pm-google');
-      const cardFields = document.getElementById('card-fields-wrapper');
-
-      [cardBtn, appleBtn, googleBtn].forEach(b => {
-        b.className = 'p-2.5 rounded-xl bg-surface-container-low flex flex-col items-center justify-center gap-1 text-on-surface-variant shadow-sm transition-all hover:text-on-surface';
-      });
-
-      if (method === 'card') {
-        cardBtn.className = 'p-2.5 rounded-xl bg-surface-container flex flex-col items-center justify-center gap-1 text-primary shadow-sm transition-all';
-        cardFields.classList.remove('hidden');
-      } else if (method === 'apple') {
-        appleBtn.className = 'p-2.5 rounded-xl bg-surface-container flex flex-col items-center justify-center gap-1 text-tertiary shadow-sm transition-all';
-        cardFields.classList.add('hidden');
-      } else {
-        googleBtn.className = 'p-2.5 rounded-xl bg-surface-container flex flex-col items-center justify-center gap-1 text-secondary shadow-sm transition-all';
-        cardFields.classList.add('hidden');
-      }
-    }
-
-    function simulateCheckout() {
-      const btn = document.getElementById('submit-btn');
-      btn.disabled = true;
-      btn.innerHTML = '<span class="material-symbols-outlined animate-spin text-[20px]">sync</span><span>Procesando Acceso...</span>';
-      
-      setTimeout(() => {
-        btn.className = 'w-full py-4 mt-space-sm rounded-xl font-title-md text-title-md font-bold text-on-primary bg-emerald-600 shadow-xl flex items-center justify-center gap-2';
-        btn.innerHTML = '<span class="material-symbols-outlined text-[22px]">check_circle</span><span>¡Bienvenido/a al Master! Redirigiendo...</span>';
-      }, 1500);
-    }
   </script>
 </div></main>
-<footer class="w-full px-gutter-mobile pt-space-md pb-24 bg-surface-container-lowest/60 text-center flex flex-col gap-2"><div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-[11px] text-on-surface-variant"><a class="hover:text-primary transition-colors" href="#aviso-legal">Aviso Legal</a><a class="hover:text-primary transition-colors" href="#privacidad">Política de Privacidad</a><a class="hover:text-primary transition-colors" href="#reembolso">Condiciones y Reembolso (15 días)</a></div><span class="font-code-snippet text-[11px] text-outline">© 2026 SEGUESDIGITAL · Triángulo Digital</span></footer><div class="fixed bottom-0 left-0 right-0 z-50 bg-surface-container-lowest/85 backdrop-blur-xl px-gutter-mobile py-3 pb-safe shadow-[0_-4px_24px_rgba(0,0,0,0.5)] flex items-center justify-between gap-3" id="sticky-cta-bar"><div class="flex flex-col"><span class="font-title-md text-title-md font-extrabold text-on-surface leading-tight">385 € <span class="font-label-sm text-label-sm text-tertiary font-bold">(-30%)</span></span><span class="font-label-sm text-[11px] text-on-surface-variant">Primera edición</span></div><a class="px-5 py-2.5 rounded-xl font-title-md text-label-md font-bold text-on-primary bg-gradient-to-r from-primary-container to-inverse-primary shadow-[0_4px_20px_rgba(77,142,255,0.45)] hover:shadow-[0_4px_26px_rgba(77,142,255,0.65)] transition-all active:scale-[0.98] shrink-0" href="aviso-pago-seguro.html">Inscribirme ahora</a></div>
+<footer class="w-full px-gutter-mobile pt-space-md pb-24 bg-surface-container-lowest/60 text-center flex flex-col gap-2"><div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-[11px] text-on-surface-variant"><a class="hover:text-primary transition-colors" href="#aviso-legal">Aviso Legal</a><a class="hover:text-primary transition-colors" href="#privacidad">Política de Privacidad</a><a class="hover:text-primary transition-colors" href="#reembolso">Condiciones y Reembolso (15 días)</a></div><span class="font-code-snippet text-[11px] text-outline">© 2026 SEGUESDIGITAL · Triángulo Digital</span></footer><div class="fixed bottom-0 left-0 right-0 z-50 bg-surface-container-lowest/85 backdrop-blur-xl px-gutter-mobile py-3 pb-safe shadow-[0_-4px_24px_rgba(0,0,0,0.5)] flex items-center justify-between gap-3" id="sticky-cta-bar"><div class="flex flex-col"><span class="font-title-md text-title-md font-extrabold text-on-surface leading-tight">385 €</span><span class="font-label-sm text-[11px] text-on-surface-variant">Primera edición</span></div><a class="px-5 py-2.5 rounded-xl font-title-md text-label-md font-bold text-on-primary bg-gradient-to-r from-primary-container to-inverse-primary shadow-[0_4px_20px_rgba(77,142,255,0.45)] hover:shadow-[0_4px_26px_rgba(77,142,255,0.65)] transition-all active:scale-[0.98] shrink-0" href="aviso-pago-seguro.html">Inscribirme ahora</a></div>
 
 
 </body></html>
