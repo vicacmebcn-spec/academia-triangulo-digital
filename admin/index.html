@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Panel de Gestión · Solicitudes Estudiantes | Triángulo Digital</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0b1326">
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+<script src="/admin/admin.js"></script>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-primary-container": "#00285d",
+            "on-tertiary-fixed-variant": "#004e5c",
+            "surface-container": "#171f33",
+            "tertiary-fixed": "#acedff",
+            "on-tertiary-container": "#002f38",
+            "surface-variant": "#2d3449",
+            "error-container": "#93000a",
+            "surface-container-lowest": "#060e20",
+            "on-surface": "#dae2fd",
+            "on-secondary-fixed": "#23005c",
+            "error": "#ffb4ab",
+            "surface-container-low": "#131b2e",
+            "surface-dim": "#0b1326",
+            "tertiary-container": "#009eb9",
+            "background": "#0b1326",
+            "on-error": "#690005",
+            "tertiary-fixed-dim": "#4cd7f6",
+            "on-secondary-fixed-variant": "#5516be",
+            "on-secondary-container": "#c4abff",
+            "on-surface-variant": "#c2c6d6",
+            "secondary-fixed": "#e9ddff",
+            "secondary-container": "#571bc1",
+            "secondary": "#d0bcff",
+            "surface-bright": "#31394d",
+            "primary": "#adc6ff",
+            "inverse-primary": "#005ac2",
+            "surface-tint": "#adc6ff",
+            "on-tertiary-fixed": "#001f26",
+            "surface-container-high": "#222a3d",
+            "on-primary-fixed-variant": "#004395",
+            "on-primary": "#002e6a",
+            "on-primary-fixed": "#001a42",
+            "outline": "#8c909f",
+            "on-tertiary": "#003640",
+            "outline-variant": "#424754",
+            "on-error-container": "#ffdad6",
+            "primary-container": "#4d8eff",
+            "surface-container-highest": "#2d3449",
+            "on-background": "#dae2fd",
+            "inverse-on-surface": "#283044",
+            "inverse-surface": "#dae2fd",
+            "tertiary": "#4cd7f6",
+            "secondary-fixed-dim": "#d0bcff",
+            "surface": "#0b1326",
+            "primary-fixed-dim": "#adc6ff",
+            "primary-fixed": "#d8e2ff",
+            "on-secondary": "#3c0091"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xl": "2.5rem",
+            "margin": "3rem",
+            "space-3xl": "6rem",
+            "space-2xl": "4rem",
+            "margin-mobile": "1.25rem",
+            "gutter": "1.5rem",
+            "space-sm": "0.5rem",
+            "space-lg": "1.5rem",
+            "space-xs": "0.25rem",
+            "gutter-mobile": "1rem",
+            "space-md": "1rem"
+          },
+          "fontFamily": {
+            "headline-xl-mobile": ["Manrope"],
+            "headline-lg": ["Manrope"],
+            "code-snippet": ["JetBrains Mono"],
+            "body-lg": ["Inter"],
+            "label-sm": ["Inter"],
+            "body-sm": ["Inter"],
+            "body-md": ["Inter"],
+            "display-hero": ["Manrope"],
+            "title-md": ["Manrope"],
+            "headline-md": ["Manrope"],
+            "display-hero-mobile": ["Manrope"],
+            "headline-sm": ["Manrope"],
+            "label-md": ["Inter"],
+            "headline-xl": ["Manrope"]
+          },
+          "fontSize": {
+            "headline-xl-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "code-snippet": ["13px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "-0.005em", "fontWeight": "400" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.06em", "fontWeight": "700" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "body-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "display-hero": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "800" }],
+            "title-md": ["18px", { "lineHeight": "26px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "display-hero-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "label-md": ["13px", { "lineHeight": "18px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "headline-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.025em", "fontWeight": "700" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col antialiased selection:bg-primary-container selection:text-on-primary-container">
+<header class="sticky top-0 z-40 w-full bg-surface-container-low/85 backdrop-blur-md">
+<div class="flex justify-between items-center w-full max-w-7xl mx-auto px-4 md:px-12 py-4 gap-3">
+<div class="flex items-center gap-3 md:gap-4 min-w-0">
+<div class="w-9 h-9 rounded-lg bg-primary-container/20 border border-primary/30 flex items-center justify-center text-primary shrink-0"><span class="material-symbols-outlined text-[20px]">change_history</span></div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm md:font-headline-md text-headline-sm md:text-headline-md font-extrabold text-primary tracking-tight leading-none">Triángulo Digital</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1 truncate">Panel de Gestión · Solicitudes Estudiantes</span>
+</div>
+</div>
+<div class="flex items-center gap-3 md:gap-4">
+<div class="hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container border border-outline-variant/30">
+<span class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant" id="promoBadge">Descuento -60% · 154 € + IVA</span>
+</div>
+<div class="flex items-center gap-3 pl-3 border-l border-outline-variant/20">
+<div class="text-right hidden md:block">
+<p class="font-label-md text-label-md text-on-surface" id="adminName">Admin</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-[12px]">SEGUESDIGITAL</p>
+</div>
+<div class="w-10 h-10 rounded-full border-2 border-primary/40 bg-primary-container/20 text-primary flex items-center justify-center font-label-md text-label-md" id="adminInitials">··</div>
+<button type="button" id="logoutBtn" title="Cerrar sesión" class="w-9 h-9 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-[20px]">logout</span></button>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-1 w-full max-w-7xl mx-auto px-4 md:px-12 py-6 md:py-8 space-y-6 md:space-y-8">
+<p id="globalMsg" role="alert" hidden class="font-body-sm text-body-sm rounded-lg px-4 py-3 border"></p>
+<section class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
+<div class="bg-surface-container-low/90 backdrop-blur-md border border-outline-variant/25 rounded-xl p-6 flex flex-col justify-between relative overflow-hidden">
+<div class="flex items-center justify-between mb-4"><span class="font-label-md text-label-md text-on-surface-variant">Pendientes de revisión</span>
+<span class="px-2.5 py-1 rounded-full bg-error-container/40 text-error font-label-sm text-label-sm border border-error/30 flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-error"></span>Requiere acción</span></div>
+<div class="flex items-baseline gap-3"><span class="font-headline-xl text-headline-xl text-on-surface" id="kpiPending">–</span><span class="font-body-sm text-body-sm text-on-surface-variant">solicitudes nuevas</span></div>
+<div class="absolute bottom-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-error/40 to-transparent"></div>
+</div>
+<div class="bg-surface-container-low/90 backdrop-blur-md border border-outline-variant/25 rounded-xl p-6 flex flex-col justify-between relative overflow-hidden">
+<div class="flex items-center justify-between mb-4"><span class="font-label-md text-label-md text-on-surface-variant">Aprobadas</span>
+<span class="px-2.5 py-1 rounded-full bg-tertiary-container/25 text-tertiary font-label-sm text-label-sm border border-tertiary/30 flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">check_circle</span>Verificadas</span></div>
+<div class="flex items-baseline gap-3"><span class="font-headline-xl text-headline-xl text-on-surface" id="kpiApproved">–</span><span class="font-body-sm text-body-sm text-on-surface-variant">matrículas validadas · <span id="kpiRejected">–</span> rechazadas</span></div>
+<div class="absolute bottom-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-tertiary/40 to-transparent"></div>
+</div>
+<div class="bg-surface-container-low/90 backdrop-blur-md border border-primary/30 rounded-xl p-6 flex flex-col justify-between relative overflow-hidden">
+<div class="flex items-center justify-between mb-3"><span class="font-label-md text-label-md text-primary">Enlace Stripe (-60% · <span id="kpiPrice">154 € + IVA</span>)</span><span class="material-symbols-outlined text-primary text-[20px]">payments</span></div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Al aprobar se crea un enlace de pago <strong class="text-on-surface">único y de un solo uso</strong> para ese alumno y se le envía por correo. Puedes copiarlo desde el detalle de cada solicitud aprobada.</p>
+<div class="absolute bottom-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-primary-container to-transparent"></div>
+</div>
+</section>
+<section class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 bg-surface-container-low/80 border border-outline-variant/20 rounded-xl p-4">
+<div class="relative flex-1 lg:max-w-md">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-[20px]">search</span>
+<input id="searchInput" type="search" placeholder="Buscar por nombre, email o centro…" class="w-full pl-11 pr-4 py-2.5 bg-surface-container-lowest border border-outline-variant/30 rounded-lg font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+</div>
+<div class="flex flex-wrap items-center gap-2" id="filterTabs">
+<button type="button" data-filter="todas" class="filter-tab px-3.5 py-2 rounded-lg font-label-md text-label-md border transition-all">Todas <span data-count="total"></span></button>
+<button type="button" data-filter="pendiente" class="filter-tab px-3.5 py-2 rounded-lg font-label-md text-label-md border transition-all">Pendientes <span data-count="pendiente"></span></button>
+<button type="button" data-filter="aprobada" class="filter-tab px-3.5 py-2 rounded-lg font-label-md text-label-md border transition-all">Aprobadas <span data-count="aprobada"></span></button>
+<button type="button" data-filter="rechazada" class="filter-tab px-3.5 py-2 rounded-lg font-label-md text-label-md border transition-all">Rechazadas <span data-count="rechazada"></span></button>
+</div>
+</section>
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+<div class="lg:col-span-7 bg-surface-container-low/90 border border-outline-variant/25 rounded-xl overflow-hidden">
+<div class="px-6 py-4 border-b border-outline-variant/20 flex items-center justify-between">
+<h2 class="font-title-md text-title-md text-on-surface">Solicitudes recientes</h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Ordenado por más recientes</span>
+</div>
+<div class="divide-y divide-outline-variant/15" id="requestsList"><p class="p-6 font-body-sm text-body-sm text-on-surface-variant">Cargando solicitudes…</p></div>
+</div>
+<aside id="detail" class="lg:col-span-5 bg-surface-container/95 backdrop-blur-md border border-outline-variant/30 rounded-xl p-6 space-y-6 lg:sticky lg:top-24 scroll-mt-24">
+<p class="font-body-sm text-body-sm text-on-surface-variant">Selecciona una solicitud para revisarla.</p>
+</aside>
+</section>
+</main>
+<footer class="w-full bg-surface-container-lowest border-t border-outline-variant/20 mt-12">
+<div class="flex flex-col md:flex-row justify-between items-center w-full max-w-7xl mx-auto px-4 md:px-12 py-6 gap-4">
+<p class="font-body-sm text-body-sm text-on-surface-variant">© 2026 Triángulo Digital by SEGUESDIGITAL. Área de Gestión Interna.</p>
+<a href="/" class="font-body-sm text-body-sm text-outline hover:text-on-surface transition-colors">← Volver a la web principal</a>
+</div>
+</footer>
+<script src="/admin/panel.js"></script>
+</body></html>
