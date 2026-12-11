@@ -1,5 +1,41 @@
 <!DOCTYPE html><html class="dark" lang="es"><head>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-7JHY8WMZPM"></script>
+<script src="https://unpkg.com/web-vitals@3/dist/web-vitals.iife.js" async></script>
+<script>
+(function(){
+    // Espera a que web-vitals esté disponible y window.gtag exista
+    function sendToGA({name, delta, id}){
+      if(typeof gtag==='function'){
+        gtag('event', name, {
+          event_category: 'Web Vitals',
+          // delta: variación de la métrica (por instancia), "id" es página session id hash
+          value: Math.round(name==='CLS'?delta*1000:delta), // para GA4: entero, multiplica CLS por 1000
+          event_label: id,
+          non_interaction: true
+        });
+      }
+    }
+    function bindVitals(){
+      if(window.webVitals){
+        webVitals.getLCP(sendToGA);
+        webVitals.getCLS(sendToGA);
+        webVitals.getINP?webVitals.getINP(sendToGA):webVitals.getFID(sendToGA);
+      }
+    }
+    if(window.webVitals){ bindVitals(); }
+    else {
+      window.addEventListener('web-vitals-loaded',bindVitals);
+      var _w = window;
+      Object.defineProperty(_w, 'webVitals', {
+        configurable: true,
+        set: function(v){
+          this._wv=v;bindVitals();
+        },
+        get: function(){return this._wv;}
+      });
+    }
+})();
+</script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
