@@ -30,3 +30,14 @@ El formulario de estudiantes envía a https://seguesdigital.com/api/solicitud-es
 - El CSS de Tailwind se compila al publicar (`npm run build`, ver `build/`): una hoja por grupo de páginas en `/assets/css/`. Ya no se usa `cdn.tailwindcss.com` en el navegador.
 - Cada `build/tw-*.config.cjs` lleva la configuración de diseño de Stitch y la lista de páginas que la usan. Si añades una página nueva, inclúyela en el `content` del grupo que corresponda.
 - Netlify ejecuta el build y publica la carpeta `dist/`.
+
+
+## SEO, buscadores e indexación con IA
+
+- `robots.txt` permite rastrear el contenido público y excluye el área `/admin/`.
+- `sitemap.xml` enumera las páginas públicas canónicas; no incluye confirmaciones ni paneles privados.
+- `llms.txt` y `llms-full.txt` describen la academia y sus recursos públicos para sistemas que consumen estos índices.
+- La clave pública de IndexNow está en `/indexnow-key.txt`. El build la copia a `dist/`.
+- Después de publicar cambios en Netlify, ejecutar `npm run indexnow:submit` desde el repositorio para notificar a Bing y otros buscadores participantes. El script lee el sitemap publicado y envía solo sus URL.
+
+IndexNow acelera la notificación de cambios; no garantiza rastreo, indexación ni posiciones. La propiedad del sitio debe verificarse por separado en Bing Webmaster Tools.

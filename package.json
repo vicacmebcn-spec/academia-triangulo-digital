@@ -3,7 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node build/build.mjs"
+    "build": "node build/build.mjs",
+    "indexnow:submit": "node build/submit-indexnow.mjs"
   },
   "devDependencies": {
     "@tailwindcss/container-queries": "0.1.1",
