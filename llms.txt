@@ -25,6 +25,15 @@ La formación aborda el proceso completo de convertir una idea en un proyecto we
 
 El enfoque está pensado para principiantes y perfiles no técnicos. No se exige dominar programación avanzada para empezar; se explican los fundamentos y se enseña a revisar el resultado de las herramientas de IA.
 
+## Cómo se relacionan los métodos
+
+La formación utiliza dos marcos complementarios, no dos cursos distintos:
+
+- Tres inteligencias: Pensar, Construir y Revisar. Es el ciclo de trabajo asistido por IA para planificar, desarrollar y comprobar un proyecto.
+- Cuatro pilares: Diseña, Construye, Publica y Vende. Es el recorrido completo para convertir una idea en un proyecto funcional y presentarlo como servicio.
+
+El ciclo de Pensar, Construir y Revisar se aplica dentro del recorrido de cuatro pilares. La IA acelera el trabajo, pero no sustituye la revisión humana, las pruebas ni la atención a la seguridad.
+
 ## Curso principal
 
 - Máster Triángulo Digital: https://academia.seguesdigital.com/formacion.html
