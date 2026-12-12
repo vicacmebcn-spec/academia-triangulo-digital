@@ -17,6 +17,15 @@ El lema formativo es «Diseña · Construye · Publica · Vende».
 
 La IA se utiliza como apoyo para pensar, diseñar, desarrollar y revisar. La formación no presenta la generación automática como sustituto de las pruebas, el criterio profesional o la seguridad.
 
+## Cómo se relacionan los dos marcos de trabajo
+
+La formación utiliza dos marcos complementarios:
+
+- **Tres inteligencias: Pensar, Construir y Revisar.** Es el ciclo de trabajo asistido por IA. Primero se entiende el problema y se planifica; después se desarrolla una solución; por último se comprueba, corrige y mejora.
+- **Cuatro pilares: Diseña, Construye, Publica y Vende.** Es el recorrido completo del proyecto: definir la experiencia, construir el producto, ponerlo en marcha y presentarlo como servicio o negocio.
+
+No son dos cursos distintos ni dos métodos que compitan. El ciclo de Pensar, Construir y Revisar se aplica dentro del recorrido de cuatro pilares.
+
 ## Curso principal: Máster Triángulo Digital
 
 Página oficial: https://academia.seguesdigital.com/formacion.html
