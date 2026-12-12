@@ -61,10 +61,10 @@ Víctor Segués, de Segués Digital.
 La academia publica guías prácticas para ayudar a comprender herramientas y decisiones antes de matricularse:
 
 - Crear una página web con IA: herramientas, instrucciones, publicación y SEO.
-- Crear una aplicación con IA: datos, usuarios, pagos y publicación.
-- Vibe coding: significado, herramientas, usos y riesgos.
-- Claude Code: funcionamiento y primeros pasos.
-- Coste de aprender a crear webs y apps con IA.
+- Crear una aplicación con IA: ruta de aprendizaje desde cero, definición de una primera versión, datos, usuarios, seguridad, pagos, pruebas y publicación. Incluye una plantilla de instrucciones para planificar la primera app.
+- Vibe coding: significado, origen, herramientas, usos y riesgos. Incluye una lista de precauciones para practicar con proyectos de prueba, control de versiones, permisos y pagos de prueba.
+- Claude Code: funcionamiento, superficies disponibles, permisos y primeros pasos. Incluye un ejercicio guiado para pedir explicaciones, planificar cambios, revisar diferencias y probar.
+- Coste de aprender a crear webs y apps con IA: compara aprendizaje gratuito, cursos y formación guiada, y explica costes externos posibles como dominios, herramientas, alojamiento, API y comisiones.
 - Criterios para elegir un curso de creación de webs y aplicaciones con IA.
 
 Índice: https://academia.seguesdigital.com/guias/
