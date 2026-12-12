@@ -61,6 +61,38 @@
   };
   function message(code) { return MSG[code] || "Ha ocurrido un error (" + esc(code || "desconocido") + "). Inténtalo de nuevo."; }
 
+  // ==== BORRADOR: Segmentación y mensajes de captación (no ejecuta envíos) ====
+  // Propuesta inicial: añadir lista y borrador de mensajes como referencia del agente (esto NO envía nada ni lee datos personales)
+  var CAPTACION_BORRADOR = {
+    segmentos: [
+      {
+        segmento: "Empresas relacionadas con tecnología IA",
+        criterio: "Buzones genéricos identificados por dominio corporativo y palabras clave IA, desarrollo, consultoría digital."
+      },
+      {
+        segmento: "Startups de software educativo",
+        criterio: "Dominios detectados en bases de startups/academias/consultoras educación digital."
+      },
+      {
+        segmento: "Agencias de marketing digital",
+        criterio: "Buzones infos@, contacto@, formacion@ en agencias de visibilidad online."
+      }
+    ],
+    mensajes: [
+      {
+        asunto: "Formación práctica para crear webs y apps con IA — Oferta exclusiva empresas (385€)",
+        cuerpo: "Hola,\n\n¿Quieres que tu equipo aprenda a construir webs o apps usando inteligencia artificial, sin necesitar experiencia previa en desarrollo? Ofrecemos el Máster Triángulo Digital (385€ + IVA edición 2026) basado en proyectos 100% reales y mentoría directa con Víctor Segués.\n\nMás información y temario: https://academia.seguesdigital.com/formacion.html\n\nSi deseas más detalles o una demo, responde a este correo. Puedes solicitar baja en cualquier momento.\n\nUn saludo,\nEquipo Triángulo Digital"
+      },
+      {
+        asunto: "¿Buscas formación de vanguardia en web y agentes IA para tu empresa?",
+        cuerpo: "Hola,\n\nDesde la academia Triángulo Digital ayudamos a equipos a dominar la creación de proyectos digitales con IA: Next.js, Tailwind, Supabase y agentes. Ofrecemos acceso directo a la edición 2026 con garantía de devolución de 15 días.\nConsulta el temario completo o solicita demo: https://academia.seguesdigital.com/formacion.html\n\nResponde a este correo para saber más o gestionar tu baja.\n\nGracias,\nVíctor Segués / Triángulo Digital"
+      },
+      {
+        asunto: "Capacita a tu equipo en desarrollo web moderno con IA (garantía incluida)",
+        cuerpo: "Hola,\n\n¿Te interesa que tu equipo maneje las últimas técnicas de desarrollo web y apps con inteligencia artificial? El Máster Triángulo Digital está abierto para inscripciones (lanzamiento 385€ + IVA, acceso vitalicio, mentoría semanal).\n\nInfórmate sobre el temario y condiciones aquí:\nhttps://academia.seguesdigital.com/formacion.html\n\nPara solicitud de baja responde a este correo.\n\nUn saludo,\nTriángulo Digital - Segués Digital"
+      }
+    ]
+  };
   window.TDAdmin = {
     client: client, api: api, esc: esc, message: message,
     setRemember: function (on) { safe(function () { localStorage.setItem(REMEMBER, on ? "1" : "0"); }); },
