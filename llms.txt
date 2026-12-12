@@ -42,6 +42,7 @@ El ciclo de Pensar, Construir y Revisar se aplica dentro del recorrido de cuatro
 - Dedicación orientativa indicada en la página del curso: 60 horas.
 - Nivel: principiante a intermedio.
 - Precio publicado: 385 € + IVA, pago único. Consultar siempre la página del curso para confirmar condiciones vigentes.
+- Precio especial para estudiantes: 154 € + IVA (60 % de descuento), después de validar matrícula o carné de estudiante en vigor.
 - La página del curso describe contenidos sobre diseño UI, desarrollo web, Next.js, Tailwind CSS, agentes de IA, Supabase, bases de datos y pagos con Stripe.
 
 ## Guías públicas gratuitas
