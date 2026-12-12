@@ -1,4 +1,9 @@
+# Contenido publico accesible para buscadores y rastreadores de IA.
+# Incluye Bingbot, OAI-SearchBot, ChatGPT-User, GPTBot, ClaudeBot,
+# Claude-SearchBot, Claude-User, PerplexityBot, Perplexity-User y Googlebot.
+# Las rutas de administracion permanecen excluidas.
 User-agent: *
+Allow: /
 Disallow: /admin/
 
 Sitemap: https://academia.seguesdigital.com/sitemap.xml

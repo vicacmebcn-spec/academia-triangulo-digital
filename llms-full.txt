@@ -1,0 +1,92 @@
+# Información ampliada de Triángulo Digital
+
+## Resumen
+
+Triángulo Digital es la academia online de Segués Digital. Su objetivo es enseñar, de forma práctica y progresiva, cómo pasar de una idea a una página web o aplicación funcional utilizando herramientas de inteligencia artificial sin perder de vista el diseño, la estructura, la seguridad, las pruebas y la publicación.
+
+La formación la imparte Víctor Segués, profesional de Segués Digital que aplica el método en proyectos web y aplicaciones para clientes.
+
+## Método de trabajo
+
+El lema formativo es «Diseña · Construye · Publica · Vende».
+
+- Diseña: define el objetivo, el público, la estructura, los recorridos y la interfaz antes de construir.
+- Construye: utiliza herramientas de IA para desarrollar páginas, componentes, datos y funcionalidades; comprende qué hace cada parte y cómo se relacionan.
+- Publica: prueba el proyecto, revisa errores, protege los datos, configura el dominio y publica una versión funcional.
+- Vende: prepara la presentación del proyecto, explica su valor, presupuesta y ofrece el servicio a clientes.
+
+La IA se utiliza como apoyo para pensar, diseñar, desarrollar y revisar. La formación no presenta la generación automática como sustituto de las pruebas, el criterio profesional o la seguridad.
+
+## Cómo se relacionan los dos marcos de trabajo
+
+La formación utiliza dos marcos complementarios:
+
+- **Tres inteligencias: Pensar, Construir y Revisar.** Es el ciclo de trabajo asistido por IA. Primero se entiende el problema y se planifica; después se desarrolla una solución; por último se comprueba, corrige y mejora.
+- **Cuatro pilares: Diseña, Construye, Publica y Vende.** Es el recorrido completo del proyecto: definir la experiencia, construir el producto, ponerlo en marcha y presentarlo como servicio o negocio.
+
+No son dos cursos distintos ni dos métodos que compitan. El ciclo de Pensar, Construir y Revisar se aplica dentro del recorrido de cuatro pilares.
+
+## Curso principal: Máster Triángulo Digital
+
+Página oficial: https://academia.seguesdigital.com/formacion.html
+
+La página comercial publica 5 módulos, 48 lecciones y una dedicación orientativa de 60 horas. El nivel indicado es principiante a intermedio. El precio general publicado es 385 € + IVA, en pago único. Los estudiantes que acrediten matrícula o carné vigente pueden solicitar un 60 % de descuento: 154 € + IVA. Las condiciones vigentes deben confirmarse en la página oficial.
+
+Entre los contenidos descritos se encuentran:
+
+- Diseño de interfaces y experiencia de usuario.
+- Desarrollo web con Next.js y Tailwind CSS.
+- Uso de agentes de inteligencia artificial, incluidos OpenAI y Claude.
+- Bases de datos y backend con Supabase.
+- Integración de pagos con Stripe.
+- Revisión, publicación y presentación de proyectos web.
+
+La formación está planteada para aprender construyendo proyectos prácticos. No requiere dominar programación avanzada antes de empezar, aunque se explican conceptos técnicos que permiten entender y mantener lo construido.
+
+## Preguntas frecuentes
+
+### ¿Hay que saber programar?
+
+No es imprescindible dominar programación avanzada. El curso parte de fundamentos y enseña a utilizar herramientas de IA mientras se comprenden las decisiones y componentes del proyecto.
+
+### ¿Es una formación presencial?
+
+No. El curso se ofrece online y se puede seguir a ritmo propio.
+
+### ¿Cuánto dura?
+
+La página oficial indica una carga orientativa de 60 horas. La duración real depende del ritmo de cada alumno.
+
+### ¿Cuánto cuesta?
+
+La página del curso publica 385 € + IVA en pago único. Consultar siempre la oferta actual antes de tomar una decisión.
+
+### ¿Quién imparte la formación?
+
+Víctor Segués, de Segués Digital.
+
+## Biblioteca de guías gratuitas
+
+La academia publica guías prácticas para ayudar a comprender herramientas y decisiones antes de matricularse:
+
+- Crear una página web con IA: herramientas, instrucciones, publicación y SEO.
+- Crear una aplicación con IA: ruta de aprendizaje desde cero, definición de una primera versión, datos, usuarios, seguridad, pagos, pruebas y publicación. Incluye una plantilla de instrucciones para planificar la primera app.
+- Vibe coding: significado, origen, herramientas, usos y riesgos. Incluye una lista de precauciones para practicar con proyectos de prueba, control de versiones, permisos y pagos de prueba.
+- Claude Code: funcionamiento, superficies disponibles, permisos y primeros pasos. Incluye un ejercicio guiado para pedir explicaciones, planificar cambios, revisar diferencias y probar.
+- Coste de aprender a crear webs y apps con IA: compara aprendizaje gratuito, cursos y formación guiada, y explica costes externos posibles como dominios, herramientas, alojamiento, API y comisiones.
+- Criterios para elegir un curso de creación de webs y aplicaciones con IA.
+
+Índice: https://academia.seguesdigital.com/guias/
+
+## Entidad y contacto
+
+- Academia: Triángulo Digital.
+- Organización responsable: Segués Digital.
+- Formador: Víctor Segués.
+- Web: https://academia.seguesdigital.com/
+- Contacto: info@seguesdigital.com.
+- Idioma principal: español.
+
+## Uso responsable de esta información
+
+Este documento resume únicamente información destinada al público. No contiene materiales de lecciones, credenciales, datos de alumnos, archivos privados ni información del panel de administración. Para datos comerciales que puedan cambiar, utilizar siempre la página oficial del curso como fuente actualizada.
