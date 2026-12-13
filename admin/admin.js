@@ -85,10 +85,10 @@
       },
       {
         asunto: "¿Buscas formación de vanguardia en web y agentes IA para tu empresa?",
-        cuerpo: "Hola,\n\nDesde la academia Triángulo Digital ayudamos a equipos a dominar la creación de proyectos digitales con IA: Next.js, Tailwind, Supabase y agentes. Ofrecemos acceso directo a la edición 2026 con garantía de devolución de 15 días.\nConsulta el temario completo o solicita demo: https://academia.seguesdigital.com/formacion.html\n\nResponde a este correo para saber más o gestionar tu baja.\n\nGracias,\nVíctor Segués / Triángulo Digital"
+        cuerpo: "Hola,\n\nDesde la academia Triángulo Digital ayudamos a equipos a dominar la creación de proyectos digitales con IA: Next.js, Tailwind, Supabase y agentes. Ofrecemos acceso directo a la edición 2026.\nConsulta el temario completo o solicita demo: https://academia.seguesdigital.com/formacion.html\n\nResponde a este correo para saber más o gestionar tu baja.\n\nGracias,\nVíctor Segués / Triángulo Digital"
       },
       {
-        asunto: "Capacita a tu equipo en desarrollo web moderno con IA (garantía incluida)",
+        asunto: "Capacita a tu equipo en desarrollo web moderno con IA (acompañamiento incluido)",
         cuerpo: "Hola,\n\n¿Te interesa que tu equipo maneje las últimas técnicas de desarrollo web y apps con inteligencia artificial? El Máster Triángulo Digital está abierto para inscripciones (lanzamiento 385€ + IVA, acceso vitalicio, mentoría semanal).\n\nInfórmate sobre el temario y condiciones aquí:\nhttps://academia.seguesdigital.com/formacion.html\n\nPara solicitud de baja responde a este correo.\n\nUn saludo,\nTriángulo Digital - Segués Digital"
       }
     ]
