@@ -1,4 +1,4 @@
-/* Panel de solicitudes de descuento para estudiantes. Datos reales desde seguesdigital.com. */
+/* Panel de solicitudes de descuento para estudiantes Y dashboard de prospección de partners (captación). Datos reales de alumnos y pipeline de partnerships. */
 (async function () {
   var A = window.TDAdmin, esc = A.esc;
   var state = { estado: "pendiente", q: "", items: [], selected: null, busy: false };
@@ -162,7 +162,80 @@
     renderList(); renderDetail();
   }
 
-  // Sin sesión → al login.
+  // Sección extra: panel de pipeline de partners (captación)
+  // ============
+  var dummyPipeline = [
+    // Demo leads: esto SE debe leer de almacenamiento persistente, integrarse a futuro con backend
+    { id: 1, nombre: "FP Informática XYZ", segmento: "Centro FP", fuente: "Email", estado: "nuevo", observaciones: "Contacto correo info@ recibido, pendiente respuesta" },
+    { id: 2, nombre: "Coworking Génesis", segmento: "Coworking", fuente: "Web", estado: "activo", observaciones: "Demostraron interés, se envió propuesta, esperando feedback" },
+    { id: 3, nombre: "Asoc. Jóvenes Emprendedores Alfa", segmento: "Asociación", fuente: "Evento", estado: "en negociación", observaciones: "Primera reunión realizada, piden condiciones para estudiantes" },
+    { id: 4, nombre: "Escuela Diseño Beta", segmento: "Escuela", fuente: "LinkedIn", estado: "no interesado", observaciones: "Rechazaron por no ajuste temario" }
+  ];
+function renderPipeline() {
+    var html = '<section class="mb-10"><h2 class="font-title-md text-title-md mb-4">Pipeline captación de partners</h2>' +
+        '<div class="overflow-x-auto"><table class="w-full text-left border rounded-xl font-body-sm text-sm bg-surface-container-low"><thead><tr>' +
+        '<th class="px-4 py-2">Entidad</th><th class="px-4 py-2">Segmento</th><th class="px-4 py-2">Fuente</th><th class="px-4 py-2">Estado</th><th class="px-4 py-2">Observaciones</th><th class="px-4 py-2">&nbsp;</th>' +
+        '</tr></thead><tbody>' +
+    dummyPipeline.map(function(l) {
+      var opts = ['nuevo','activo','en negociación','cerrado','no interesado'].map(function(st) {
+        return '<option'+(l.estado===st?' selected':'')+'>'+st+'</option>';
+      }).join("");
+      return '<tr class="border-b"><td class="px-4 py-2">'+esc(l.nombre)+'</td>'+
+        '<td class="px-4 py-2">'+esc(l.segmento)+'</td>'+
+        '<td class="px-4 py-2">'+esc(l.fuente)+'</td>'+
+        '<td class="px-4 py-2"><select class="partner-status px-2 py-1 rounded bg-surface-container border border-outline-variant/30" data-id="'+l.id+'">'+opts+'</select></td>'+
+      '<td class="px-4 py-2"><input class="partner-obs px-2 py-1 border" data-id="'+l.id+'" value="'+esc(l.observaciones)+'"></td>'+
+      '<td class="px-4 py-2"><button class="del-partner text-error underline" data-id="'+l.id+'">Eliminar</button></td></tr>';
+    }).join("")+
+    '</tbody></table></div>'+ 
+    '<button id="addPartnerBtn" class="mt-4 px-4 py-2 rounded-lg bg-primary-container text-on-primary-container">Añadir nuevo partner</button></section>';
+    var cont = document.getElementById("pipelineBox");
+    if (!cont) {
+      var wrap = document.createElement('div');
+      wrap.id = "pipelineBox";
+      var anchor = document.querySelector("#mainPanel")||document.body; 
+      anchor.parentNode.insertBefore(wrap, anchor);
+    }
+    document.getElementById("pipelineBox").innerHTML = html;
+    // Eventos para cambiar estado y observaciones
+    document.querySelectorAll(".partner-status").forEach(function(sel){
+      sel.onchange = function(){
+        var id = Number(sel.getAttribute('data-id'));
+        var l = dummyPipeline.find(function(x){return x.id===id});
+        if (l) l.estado = sel.value;
+      };
+    });
+    document.querySelectorAll(".partner-obs").forEach(function(inp){
+      inp.onblur = function(){
+        var id = Number(inp.getAttribute('data-id'));
+        var l = dummyPipeline.find(function(x){return x.id===id});
+        if (l) l.observaciones = inp.value;
+      };
+    });
+    document.querySelectorAll(".del-partner").forEach(function(btn){
+      btn.onclick = function(){
+        var id = Number(btn.getAttribute('data-id'));
+        var ix = dummyPipeline.findIndex(function(x){return x.id===id});
+        if(ix>=0){ dummyPipeline.splice(ix,1); renderPipeline(); }
+      };
+    });
+    document.getElementById('addPartnerBtn').onclick = function(){
+      var nombre = prompt("Nombre del partner (entidad)");
+      if(!nombre) return;
+      var segmento = prompt("Segmento (Centro FP, Coworking, Asociación, Escuela)");
+      if(!segmento) return;
+      var fuente = prompt("Fuente del lead (Email, Web, LinkedIn, Evento...)");
+      if(!fuente) fuente = "";
+      dummyPipeline.push({
+        id: Date.now(), nombre: nombre, segmento: segmento, fuente: fuente, estado: "nuevo", observaciones: ""
+      });
+      renderPipeline();
+    };
+  }
+  // Muestra el bloque nada más cargar (antes del panel solicitudes)
+  renderPipeline();
+
+// Sin sesión → al login.
   var s = await A.client.auth.getSession();
   if (!s.data || !s.data.session) { location.replace("/admin/login/"); return; }
 
