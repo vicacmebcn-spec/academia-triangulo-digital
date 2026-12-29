@@ -89,7 +89,7 @@
       },
       {
         asunto: "Capacita a tu equipo en desarrollo web moderno con IA (acompañamiento incluido)",
-        cuerpo: "Hola,\n\n¿Te interesa que tu equipo maneje las últimas técnicas de desarrollo web y apps con inteligencia artificial? El Máster Triángulo Digital está abierto para inscripciones (lanzamiento 385€ + IVA, acceso vitalicio, mentoría semanal).\n\nInfórmate sobre el temario y condiciones aquí:\nhttps://academia.seguesdigital.com/formacion.html\n\nPara solicitud de baja responde a este correo.\n\nUn saludo,\nTriángulo Digital - Segués Digital"
+        cuerpo: "Hola,\n\n¿Te interesa que tu equipo maneje las últimas técnicas de desarrollo web y apps con inteligencia artificial? El Máster Triángulo Digital está abierto para inscripciones (lanzamiento 385€ + IVA, 1 año de acceso y 2 meses de acompañamiento).\n\nInfórmate sobre el temario y condiciones aquí:\nhttps://academia.seguesdigital.com/formacion.html\n\nPara solicitud de baja responde a este correo.\n\nUn saludo,\nTriángulo Digital - Segués Digital"
       }
     ]
   };

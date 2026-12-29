@@ -30,15 +30,15 @@ No son dos cursos distintos ni dos métodos que compitan. El ciclo de Pensar, Co
 
 Página oficial: https://academia.seguesdigital.com/formacion.html
 
-La página comercial publica 5 módulos, 48 lecciones y una dedicación orientativa de 60 horas. El nivel indicado es principiante a intermedio. El precio general publicado es 385 € + IVA (465,85 € con IVA), en pago único. Los estudiantes que acrediten matrícula o carné vigente pueden solicitar un 60 % de descuento: 154 € + IVA (186,34 € con IVA). Las condiciones vigentes deben confirmarse en la página oficial.
+La página comercial publica 17 módulos y 159 lecciones. El nivel indicado es principiante a intermedio. El precio general publicado es 385 € + IVA (465,85 € con IVA), en pago único, con 1 año de acceso y 2 meses de acompañamiento. Los estudiantes que acrediten matrícula o carné vigente pueden solicitar un 60 % de descuento: 154 € + IVA (186,34 € con IVA). Las condiciones vigentes deben confirmarse en la página oficial.
 
 Entre los contenidos descritos se encuentran:
 
 - Diseño de interfaces y experiencia de usuario.
-- Desarrollo web con Next.js y Tailwind CSS.
-- Uso de agentes de inteligencia artificial, incluidos OpenAI y Claude.
-- Bases de datos y backend con Supabase.
-- Integración de pagos con Stripe.
+- Desarrollo de webs y aplicaciones con inteligencia artificial.
+- Bases de datos, usuarios y permisos.
+- Publicación, dominios y control de versiones.
+- SEO, analítica, marketing digital y producción audiovisual.
 - Revisión, publicación y presentación de proyectos web.
 
 La formación está planteada para aprender construyendo proyectos prácticos. No requiere dominar programación avanzada antes de empezar, aunque se explican conceptos técnicos que permiten entender y mantener lo construido.
@@ -55,7 +55,7 @@ No. El curso se ofrece online y se puede seguir a ritmo propio.
 
 ### ¿Cuánto dura?
 
-La página oficial indica una carga orientativa de 60 horas. La duración real depende del ritmo de cada alumno.
+Son 159 lecciones grabadas en 17 módulos, con 1 año de acceso. La duración depende del ritmo de cada alumno.
 
 ### ¿Cuánto cuesta?
 

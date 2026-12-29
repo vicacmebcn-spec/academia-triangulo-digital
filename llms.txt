@@ -38,12 +38,13 @@ El ciclo de Pensar, Construir y Revisar se aplica dentro del recorrido de cuatro
 
 - Máster Triángulo Digital: https://academia.seguesdigital.com/formacion.html
 - Modalidad: online.
-- Estructura publicada: 5 módulos y 48 lecciones.
-- Dedicación orientativa indicada en la página del curso: 60 horas.
+- Estructura publicada: 17 módulos y 159 lecciones.
 - Nivel: principiante a intermedio.
+- Acceso: 1 año, con las actualizaciones incluidas.
+- Acompañamiento: 2 meses.
 - Precio publicado: 385 € + IVA (465,85 € con IVA), pago único. Consultar siempre la página del curso para confirmar condiciones vigentes.
-- Precio especial para estudiantes: 154 € + IVA (186,34 € con IVA) (60 % de descuento), después de validar matrícula o carné de estudiante en vigor.
-- La página del curso describe contenidos sobre diseño UI, desarrollo web, Next.js, Tailwind CSS, agentes de IA, Supabase, bases de datos y pagos con Stripe.
+- Precio especial para estudiantes: 154 € + IVA (186,34 € con IVA; 60 % de descuento), después de validar matrícula o carné de estudiante en vigor.
+- La página del curso describe contenidos sobre diseño, desarrollo de webs y apps con IA, bases de datos, publicación, SEO, analítica, marketing y vídeo.
 
 ## Guías públicas gratuitas
 
