@@ -41,7 +41,7 @@ Entre los contenidos descritos se encuentran:
 - SEO, analítica, marketing digital y producción audiovisual.
 - Revisión, publicación y presentación de proyectos web.
 
-La formación está planteada para aprender construyendo proyectos prácticos. No requiere dominar programación avanzada antes de empezar, aunque se explican conceptos técnicos que permiten entender y mantener lo construido.
+La formación está planteada para aprender construyendo un proyecto propio de principio a fin, con plantillas y prompts para repetir después el método. No requiere dominar programación avanzada antes de empezar, aunque se explican conceptos técnicos que permiten entender y mantener lo construido.
 
 ## Preguntas frecuentes
 
