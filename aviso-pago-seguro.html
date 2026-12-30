@@ -27,7 +27,96 @@
     }
   </style>
 
-<link rel="stylesheet" href="/assets/css/principal.css"></head><body class="bg-background text-on-background min-h-screen flex flex-col font-body-md text-body-md antialiased selection:bg-primary-container selection:text-on-primary-container">
+<link rel="stylesheet" href="/assets/css/principal.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://academia.seguesdigital.com/#localbiz",
+      "name": "Triángulo Digital",
+      "legalName": "Segués Digital (Triángulo Digital)",
+      "alternateName": "Academia Segués Digital",
+      "url": "https://academia.seguesdigital.com/aviso-pago-seguro.html",
+      "description": "Pago seguro con Stripe para el Máster en Desarrollo y Diseño Web con IA. Academia de referencia en formación digital y desarrollo web con inteligencia artificial.",
+      "logo": "https://academia.seguesdigital.com/logo.png",
+      "image": "https://academia.seguesdigital.com/og-home.jpg?v=2",
+      "areaServed": "ES",
+      "email": "info@seguesdigital.com",
+      "founder": {
+        "@type": "Person",
+        "name": "Víctor Segués",
+        "url": "https://seguesdigital.com/"
+      },
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Segués Digital",
+        "url": "https://seguesdigital.com/"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://academia.seguesdigital.com/#pago-seguro-master",
+      "serviceType": "Inscripción y pago seguro en el Máster de Desarrollo y Diseño Web con IA",
+      "provider": { "@id": "https://academia.seguesdigital.com/#localbiz" },
+      "areaServed": "ES",
+      "offers": {
+        "@type": "Offer",
+        "price": "385",
+        "priceCurrency": "EUR",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "price": "465.85",
+          "priceCurrency": "EUR",
+          "valueAddedTaxIncluded": true
+        },
+        "availability": "http://schema.org/InStock",
+        "url": "https://academia.seguesdigital.com/aviso-pago-seguro.html"
+      },
+      "description": "Pago seguro para el Máster en Desarrollo y Diseño Web con IA. Adquisición mediante Stripe, opción de pago único y fraccionado.",
+      "url": "https://academia.seguesdigital.com/aviso-pago-seguro.html"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿En qué consiste la protección de pago seguro en Triángulo Digital?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La inscripción al Máster se gestiona con Stripe, plataforma que encripta los datos de pago y asegura la operación con las máximas garantías del mercado."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué métodos de pago puedo usar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Se aceptan pagos con tarjeta y opción a 3 cuotas mensuales sin intereses vía Klarna, siempre con Stripe como intermediario seguro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿El precio incluye IVA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. El precio mostrado incluye IVA (465,85 € para España). Si resides fuera de España, Stripe calcula el IVA según tu país o dirección a la hora de pagar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué datos personales se recogen en el proceso de pago?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Solo los datos necesarios para procesar el pago y emitir factura (correo, nombre y dirección de facturación). No se almacenan datos de tarjeta en Triángulo Digital."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head><body class="bg-background text-on-background min-h-screen flex flex-col font-body-md text-body-md antialiased selection:bg-primary-container selection:text-on-primary-container">
 <div class="fixed inset-0 pointer-events-none ambient-glow z-0"></div>
 <!-- TopNavBar -->
 <header class="sticky top-0 z-50 w-full bg-surface-container-low/85 dark:bg-surface-container-low/85 backdrop-blur-md shadow-none">
