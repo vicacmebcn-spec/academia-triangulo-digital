@@ -3,7 +3,7 @@
 import { execSync } from "node:child_process";
 import { cpSync, mkdirSync, readdirSync, rmSync, statSync } from "node:fs";
 
-const SKIP = new Set(["node_modules", "build", "dist", ".git", ".github", "package.json", "package-lock.json", "netlify.toml", "README.md"]);
+const SKIP = new Set(["node_modules", "build", "dist", ".git", ".github", "package.json", "package-lock.json", "netlify.toml", "README.md", "AGENTS.md"]);
 rmSync("dist", { recursive: true, force: true });
 mkdirSync("dist/assets/css", { recursive: true });
 for (const name of readdirSync(".")) {
